@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembelajaran SMA Kelas 10</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    text-align:center;
+    background:rgba(255,255,255,0.08);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(20px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.4);
+    width:90%;
+    max-width:900px;
+}
+
+h1{
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.creator{
+    opacity:0.7;
+    margin-bottom:30px;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+footer{
+    margin-top:25px;
+    opacity:0.6;
+    font-size:13px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Pembelajaran SMA Kelas 10</h1>
+    <div class="creator">Kurikulum Merdeka<br>Dibuat oleh: Muhammad Tasbih</div>
+
+    <div class="menu">
+
+        <button onclick="openPDF('https://drive.google.com/file/d/1V0CE8XoSwLWdf0WXPmZK8spbcjwmrqaE/view?usp=drivesdk')">Bahasa Indonesia</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1saiiUr0P85LwJA0PwurLyynuF3jea0je/view?usp=drivesdk')">Matematika</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1-r9MxQlS2ol2N7bHB6BcZUcSKuDrtsFh/view?usp=drivesdk')">Bahasa Inggris</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1jvl-BdWGNMHTcTC_YCZkdUhTkieSm0cc/view?usp=drivesdk')">IPS</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1y8vPqwXTxdL06ZKPG-wxbysnMWNLkvfD/view?usp=drivesdk')">IPA</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1ISkHSlShJ1PsyvdxznY2igK5nmtnHFJ7/view?usp=drivesdk')">Sejarah</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1XT3CEnGggJOmjIHnuomJMN2ROP4DsLUF/view?usp=drivesdk')">PKN</button>
+        <button onclick="openPDF('https://drive.google.com/file/d/1AVjnWIQ4NJGkJWE-C9ZNO5MynR-yhnIq/view?usp=drivesdk')">TIK</button>
+
+    </div>
+
+    <footer>
+        © 2026 Muhammad Tasbih
+    </footer>
+</div>
+
+<script>
+function openPDF(link){
+    window.open(link, '_blank');
+}
+</script>
+
+</body>
+</html>
